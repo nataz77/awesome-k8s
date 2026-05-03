@@ -16,6 +16,7 @@ Pull requests with additional tools and projects are more than welcome!
 ## Kubernetes orchestration management
 - [Rancher](https://rancher.com/) is multi-cluster container management system, built to give team members a 360&deg; view on the cluster.
 - [Kubernetes dashboard](https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/) is a web-based Kubernetes user interface. You can use Dashboard to deploy containerized applications to a Kubernetes cluster, troubleshoot your containerized application, and manage the cluster resources.
+- [KubeStellar Console](https://github.com/kubestellar/console) is an AI-powered, open-source multi-cluster Kubernetes management console with 150+ dashboard cards, built-in AI chat agent, MCP bridge for agent integration, and real-time cluster observability.
 
 ## Kubernetes infrastructure management
 - [Crossplane](https://crossplane.io/) is an open source Kubernetes add-on that supercharges your Kubernetes clusters enabling you to provision and manage infrastructure, services, and applications from kubectl.
